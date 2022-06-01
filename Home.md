@@ -1,3 +1,3 @@
 목차
 =========    
-01. Data Structure
+01. Linked List
